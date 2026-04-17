@@ -1,0 +1,9 @@
+**/node_modules
+**/dist
+.git
+.github
+.env
+*.code-workspace
+README.md
+docker-compose.yml
+.dockerignore
