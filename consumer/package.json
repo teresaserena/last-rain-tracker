@@ -1,0 +1,16 @@
+{
+  "name": "@last-rain-tracker/consumer",
+  "version": "1.0.0",
+  "description": "Consumes rain events from Kafka and forwards them to Home Assistant.",
+  "private": true,
+  "main": "dist/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "kafkajs": "^2.2.4"
+  }
+}

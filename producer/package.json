@@ -1,0 +1,16 @@
+{
+  "name": "@last-rain-tracker/producer",
+  "version": "1.0.0",
+  "description": "Produces rain events to Kafka based on weather data.",
+  "private": true,
+  "main": "dist/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "kafkajs": "^2.2.4"
+  }
+}

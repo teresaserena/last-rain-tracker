@@ -2,11 +2,14 @@
   "name": "last-rain-tracker",
   "version": "1.0.0",
   "description": "Sends how long it's been since the last rain storm to home assistant. Used for automating watering systems.",
-  "main": "index.js",
+  "private": true,
+  "workspaces": [
+    "consumer",
+    "producer"
+  ],
   "scripts": {
-    "build": "tsc",
-    "start": "node dist/index.js",
-    "dev": "tsc --watch",
+    "build": "npm run build --workspaces",
+    "dev": "npm run dev --workspaces",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -16,12 +19,15 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
   "bugs": {
     "url": "https://github.com/teresaserena/last-rain-tracker/issues"
   },
   "homepage": "https://github.com/teresaserena/last-rain-tracker#readme",
   "devDependencies": {
     "typescript": "^6.0.2"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "log4js": "^6.9.1"
   }
 }
